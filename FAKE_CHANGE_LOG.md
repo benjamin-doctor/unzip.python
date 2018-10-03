@@ -2,3 +2,4 @@
 2018-10-02 08:11:35 +0000 - refactor module
 2018-10-03 17:01:38 +0000 - update code
 2018-10-03 14:39:40 +0000 - update code
+2018-10-03 10:59:20 +0000 - improve function
