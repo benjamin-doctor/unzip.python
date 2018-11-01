@@ -36,3 +36,4 @@
 2018-10-29 16:53:46 +0000 - improve function
 2018-10-31 11:32:11 +0000 - update docs
 2018-11-01 20:42:09 +0000 - refactor module
+2018-11-01 18:26:56 +0000 - improve function
