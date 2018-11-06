@@ -43,3 +43,4 @@
 2018-11-03 19:03:50 +0000 - update code
 2018-11-05 16:32:41 +0000 - improve function
 2018-11-05 20:40:07 +0000 - refactor module
+2018-11-06 17:38:16 +0000 - update docs
